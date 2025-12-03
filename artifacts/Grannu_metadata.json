@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.21+commit.d9974bed"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Lesson1.sol": "Grannu"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Lesson1.sol": {
+			"keccak256": "0xe0471e817b3d7e7180965f41ee2bd72d3705760aab5ba6664271b93900543fc3",
+			"license": "UNLICENSED",
+			"urls": [
+				"bzz-raw://fc97657f761576bbd0c1831c5281a103e502242edd5d77d34b50c9abba91a998",
+				"dweb:/ipfs/QmZ6Kud8WNN8tZvCFgfhAhEoaVpziiyiRcgf98jZkRwFwn"
+			]
+		}
+	},
+	"version": 1
+}
